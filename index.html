@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Formulário</title>
+</head>
+<body>
+        <div class="div0">
+        <img src="Logo.png" class="logo" alt="logo"><br>
+        <img src="ilustracao.png" class="imagem" alt="ilustracao">
+        </div>
+
+    <form>
+        <div class="div1">
+        <img src="voltar.png" alt="voltar">
+        <h1>Formulário de matrícula</h1>
+        <h2>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</h2>
+        </div>
+
+        <div class="div2">
+        <h1>Informações da criança</h1>
+        <label for="name">Nome completo*</label><br>
+        <input type="text" id="nome" placeholder="Qual o nome da criança?"><br>
+        <label for="data">Data de nascimento*</label><br>
+        <input type="date" id="data" name="data"><br>
+
+        <fieldset>
+            <legend>Sexo:</legend>
+            <input type="radio" id="masculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label><br>
+            <input type="radio" id="feminino" name="genero" value="feminino">
+            <label for="feminino">Feminino</label>
+        </fieldset>
+
+        <label for="informacoes">Informações médicas:</label><br>
+        <textarea name="informacoes" id="informacoes"></textarea><br>
+
+        <label for="certidao">Certidão de nascimento</label><br>
+        <input type="file" id="certidao" name="certidao" accept="image/png, image/jpeg"/>
+        </div>
+
+        <div class="div3">
+        <h1>Endereço residencial</h1>
+        <label for="cep">CEP</label><br>
+        <input type="number" id="cep" name="cep"><br>
+
+        <label for="rua">Rua</label><br>
+        <input type="text" id="rua" name="rua" placeholder="Rua das flores"><br>
+
+        <label for="numero">Número</label><br>
+        <input type="number" id="numero" name="numero"><br>
+
+        <label for="cidade">Cidade</label><br>
+        <input type="text" id="cidade" name="cidade"><br>
+
+        <label for="estado">Estado</label><br>
+        <input type="text" id="estado" name="estado"><br>
+        </div>
+
+        <div class="div4">
+        <h1>Informações do responsável</h1>
+        <label for="name">Nome do responsável</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Nome do responsável"><br>
+        <small>Principal responsável legal e contato de emergência</small><br>
+
+        <label for="telefone">Telefone</label><br>
+        <input type="number" id="telefone" name="telefone" placeholder="(00)0 0000-0000"><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email"><br>
+        <footer>Insira um email válido</footer><br>
+        </div><p>
+
+        <div class="div5">
+            <h1>Opções de matrícula</h1>
+            <label>Selecione o turno de estudo</label>
+            <fieldset>
+                <button><input type="radio" id="manha" name="turno" value="manha"><img src="cloud-02.png">Manhã</i></button>
+                <button><input type="radio" id="tarde" name="turno" value="tarde"><img src="sun-02.png">Tarde</i></button>
+            </fieldset>
+
+            <label>Em qual esporte você gostaria de inscrever seu filho?</label>
+            <fieldset>
+
+                <button><img src="football.png"><br><input type="radio" id="futebol" name="esporte" value="futebol">Futebol</button>
+
+                <button><img src="basketball.png"><br><input type="radio" id="basquete" name="esporte" value="basquete">Basquete</button>
+
+                <button><img src="swimming.png"><br><input type="radio" id="natacao" name="esporte" value="natacao">Natação</button>
+
+                <button><img src="yoga.png"><br><input type="radio" id="yoga" name="esporte" value="yoga">Yoga</button>
+
+                <button><img src="volleyball.png"><br><input type="radio" id="volei" name="esporte" value="volei">Volley</button>
+
+                <button><img src="boxing.png"><br><input type="radio" id="boxe" name="esporte" value="boxe">Boxe</button>
+            </fieldset>
+        </div>
+        <div class="div6">
+            <input type="checkbox" id="ciente">
+            <label for="ciente">Declaro que li e concordo com os <a href="">Termos e Condições</a> e com a <a href=""> Política de Privacidade</a> da Escola Estrela do Amanhã.</label><br>
+        </div>
+
+        <button type="submit" class="save-button">Salvar Respostas</button>
+        <button type="submit" class="submit-button">Fazer Matrícula</button>
+    </form>
+</body>
+</html>

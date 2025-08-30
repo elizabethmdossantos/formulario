@@ -1,0 +1,116 @@
+body{
+background: white;
+width: 360;
+height: 3254;
+angle: 0 deg;
+opacity: 1;
+}
+form{
+width: 360;
+height: 2926;
+top: 324px;
+padding: 24px;
+gap: 48px;
+angle: 0 deg;
+opacity: 1;
+background: #FFFFFF;
+}
+.div0{
+background: #FEE7D6;
+text-align: center;
+align-items: center;
+}
+.div1{
+width: 312;
+height: 110;
+gap: 8px;
+angle: 0 deg;
+opacity: 1;
+}
+.div2{
+width: 312;
+height: 668;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+}
+.div3{
+width: 312;
+height: 480;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+}
+.div4{
+width: 312;
+height: 364;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.div5{
+width: 312;
+height: 696;
+gap: 20px;
+angle: 0 deg;
+opacity: 1;
+}
+.div6{
+width: 312;
+height: 96;
+gap: 12px;
+angle: 0 deg;
+opacity: 1;
+}
+label{
+width: 512;
+height: 72;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 140%;
+letter-spacing: 0%;
+color: var(--text-colors-text-secondary, #57534E);
+}
+input{
+width: 312;
+height: 188;
+gap: 8px;
+angle: 0 deg;
+opacity: 1;
+}
+h1{
+width: 312;
+height: 30;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 125%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #292524;
+}
+h2{
+width: 312;
+height: 72;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 150%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #57534E;
+}
